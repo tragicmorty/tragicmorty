@@ -1,5 +1,7 @@
 <img width="2048" height="820" alt="Untitled221_20261216142339" src="https://github.com/user-attachments/assets/ad4f106d-7952-45fa-a065-ae541b1d978b" />
 
+<sup>SIGN MY ATA PLS !!</sup>
+
 ## ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀──────── ꒰ ABOUT ME ꒱ ────────
 
 **˚.  NAMES :** Morty,  Morti,  Mort,  Wadey  or  Wade !! .⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
