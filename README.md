@@ -1,7 +1,8 @@
 <img width="2048" height="820" alt="Untitled221_20261216142339" src="https://github.com/user-attachments/assets/ad4f106d-7952-45fa-a065-ae541b1d978b" />
 
-<sup>SIGN MY ATA PLS !!</sup>
+✦ <sub>SIGN MY ATA PLS !!</sub>
 
+# ‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿
 ## ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀──────── ꒰ ABOUT ME ꒱ ────────
 
 **˚.  NAMES :** Morty,  Morti,  Mort,  Wadey  or  Wade !! .⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
@@ -38,4 +39,4 @@
 
  〜⁠(╥﹏╥)⁠〜
 
-<ins> art in banner by : @ lochratgagruk on tumblr </ins>
+<ins>art in banner by : [@lochratgagruk](https://www.tumblr.com/lochratgagruk?source=share) on tumblr</ins>
