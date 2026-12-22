@@ -27,13 +27,14 @@
 
   **˚.  INTERACT IF :**  You ship Rickorty ( PLEASE !! I REALLY NEED FRIENDS WHO LIKE IT ) , You like RnM, Or you just want some friends !! There's no need to fit this criteria to be my friend . Anyone is welcome with me as long as they're not in my DNIs !!
 
-  **˚.  DO NOT INTERACT IF :** You are an anti. For your own good. ; If you are Transphobic , Racist , Ableist , Sexist, Homophobic , a Pred , a Nazi/Fascist of any kind, Antifictionkin, Antiyume, Antifurry , Anti-xenoprns or MAGA , fuck off . DO NOT try to befriend me if under the age of 12 . Thin Ice if religious !! I'm Antitheist. I will respect you as a person , of course .
+  **˚.  DO NOT INTERACT IF :** You are an anti. For your own good. ; If you are Transphobic , Racist , Ableist , Sexist, Homophobic , a Pred , a Nazi/Fascist of any kind, Antifictionkin, Antiyume, Antifurry , Anti-xenoprns or MAGA , fuck off . DO NOT try to befriend me if under the age of 12 . If you are a Harmful Radqueer (supporting Transrace, MAPs etc. ) i dont think i'll be very comfortable with yo, i dont condone any of those things. If you're not harmful then it's ok to interact !! Just know that i'm not very familiar with this stuff ok . . . Thin Ice if religious !! I'm Antitheist. I will respect you as a person , of course .
 
  ## ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀──────── ꒰ PTOWN BOUNDARIES ꒱ ────────
 
  - DO NOT copy any of my ponies.
+ - I'd rather you used whispers to communicate with me since i might miss messages .
  - Preferably don't cover my pony for a long period of time unless you are trying to cuddle !! It kinda bothers me :(
- - You are 100% free to cuddle, hide or interact with me ! Preferably W2I.
+ - You are 100% free to cuddle, hide or interact with me ! Preferably W2I .
  - You are free to friend me, but i might decline if i don't know who you are. So I'd rather you sent me a whisper first !!!
  - Same goes for parties ! I'll probably decline if you invite me out of nowhere or if i'm already in a party, so send me a whisper first !
 
