@@ -27,7 +27,7 @@
 
   **˚.  INTERACT IF :**  You ship Rickorty ( PLEASE !! I REALLY NEED FRIENDS WHO LIKE IT ) , You like RnM, Or you just want some friends !! There's no need to fit this criteria to be my friend . Anyone is welcome with me as long as they're not in my DNIs !!
 
-  **˚.  DO NOT INTERACT IF :** You are an anti. For your own good. ; If you are Transphobic , Racist , Ableist , Sexist, Homophobic , a Pred , a Nazi/Fascist of any kind, Antifictionkin, Antiyume, Antifurry , Anti-xenoprns or MAGA , fuck off . DO NOT try to befriend me if under the age of 12 . If you are a Harmful Radqueer (supporting Transrace, MAPs etc. ) i dont think i'll be very comfortable with yo, i dont condone any of those things. If you're not harmful then it's ok to interact !! Just know that i'm not very familiar with this stuff ok . . . Thin Ice if religious !! I'm Antitheist. I will respect you as a person , of course .
+  **˚.  DO NOT INTERACT IF :** You are an anti. For your own good. ; If you are Transphobic , Racist , Ableist , Sexist, Homophobic , a Pred , a Nazi/Fascist of any kind, Antifictionkin, Antiyume, Antifurry , Anti-xenoprns or MAGA , fuck off . DO NOT try to befriend me if under the age of 12 . If you are a Harmful Radqueer (supporting TransIDs, Paraphilias etc. ) i dont think i'll be very comfortable with you , i dont condone any of those things . If you're not harmful then it's ok to interact !! Just know that i'm not very familiar with this stuff ok . . . Thin Ice if religious !! I'm Antitheist. I will respect you as a person , of course .
 
  ## ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀──────── ꒰ PTOWN BOUNDARIES ꒱ ────────
 
