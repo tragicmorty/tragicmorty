@@ -1,5 +1,4 @@
-<img width="2048" height="820" alt="Untitled221_20261216142339" src="https://github.com/user-attachments/assets/ad4f106d-7952-45fa-a065-ae541b1d978b" />
-
+<img width="1200" height="882" alt="tumblr_8e7bdfc42b73677a4443a01524dd1ad3_aaf01cb3_400" src="https://github.com/user-attachments/assets/abe0bb03-bb36-4dcc-8cee-2c7bd23ac9c6" />
 ✦ <sub>SIGN MY ATA & DECO MY TREE/nf !!</sub>
 
 # ‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿
@@ -27,7 +26,7 @@
 
   **˚.  INTERACT IF :**  You ship Rickorty ( PLEASE !! I REALLY NEED FRIENDS WHO LIKE IT ) , You like RnM, Or you just want some friends !! There's no need to fit this criteria to be my friend . Anyone is welcome with me as long as they're not in my DNIs !!
 
-  **˚.  DO NOT INTERACT IF :** You are an anti. For your own good. ; If you are Transphobic , Racist , Ableist , Sexist, Homophobic , a Pred , a Nazi/Fascist of any kind, Antifictionkin, Antiyume, Antifurry , Anti-xenoprns or MAGA , fuck off . DO NOT try to befriend me if under the age of 12 . If you are a Harmful Radqueer (supporting harmful TransIDs, hamrful Paraphilias etc. ) i dont think i'll be very comfortable with you , though it's not a DNI , but i dont condone anything that hurts others . If you're not harmful then it's ok to interact !! Just know that i'm not very familiar with this stuff ok . . . Thin Ice if religious !! I'm Antitheist. I will respect you as a person , of course .
+  **˚.  DO NOT INTERACT IF :** You are an anti. For your own good. ; If you are Transphobic , Racist , Ableist , Sexist, Homophobic , a Pred , a Nazi/Fascist of any kind, Transmed , Antifictionkin , Antiyume , Antifurry , Anti-xenoprns or MAGA , fuck off . DO NOT try to befriend me if under the age of 12 . If you are a Harmful Radqueer (supporting harmful TransIDs, hamrful Paraphilias etc. ) i dont think i'll be very comfortable with you , though it's not a DNI , but i dont condone anything that hurts others . If you're not harmful then it's ok to interact !! Just know that i'm not very familiar with this stuff ok . . . Thin Ice if religious !! I'm Antitheist. I will respect you as a person , of course .
 
  ## ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀──────── ꒰ PTOWN BOUNDARIES ꒱ ────────
 
@@ -40,7 +39,7 @@
 
  〜⁠(╥﹏╥)⁠〜
 
-<ins>art in banner by : [@lochratgagruk](https://www.tumblr.com/lochratgagruk?source=share) on tumblr</ins>
+<ins>art in banner by : [@rickbotlove](https://www.tumblr.com/rickbotlove?source=share) on tumblr</ins>
 
 
 <img width="98" height="56" alt="tumblr_bb7993c1963c0c7faed5426aa750818e_7028c6d9_250" src="https://github.com/user-attachments/assets/8df5fcca-7b66-4803-949a-96a20456b98f" />
@@ -64,6 +63,14 @@
 <img width="150" height="20" alt="tumblr_ea7b17029c39674491b18f72cbc586c5_0e55275c_250" src="https://github.com/user-attachments/assets/4513748d-dbfa-492b-ad9d-a53fe2c0e699" />
 <img width="150" height="20" alt="tumblr_e272ad39a313f248b82866fad20763e6_5f8484d8_250" src="https://github.com/user-attachments/assets/31dbbd73-c586-4333-8087-f8742b675b06" />
 <img width="150" height="20" alt="tumblr_97fd44bee1d73d013086a7b2b1e67a4c_796f8e99_250" src="https://github.com/user-attachments/assets/a82b6b51-b7a8-4f36-b559-0a7ddb690bd4" />
+<img width="150" height="20" alt="tumblr_a4e1f92fcfdc89dd482b3f57ac251bd3_2cf2db78_250" src="https://github.com/user-attachments/assets/603d13ef-71b9-4319-9da0-7e215e876ab4" />
 <img width="150" height="20" alt="tumblr_af54ef268f1c45cc1bfa215cc36075cb_8e2f8a3e_250" src="https://github.com/user-attachments/assets/0b78fb95-8d41-4977-8e84-fe7842af8aa9" />
 <img width="150" height="20" alt="tumblr_ed5ca525b73e7b3a77a24b5ab70b31d9_dadcb62b_400" src="https://github.com/user-attachments/assets/37ef9d4f-0e42-4b1e-886a-8e4bee67ee05" />
-
+<img width="150" height="20" alt="tumblr_0563699b730b3b41eeb9731be38cb3c2_354b9dfb_250" src="https://github.com/user-attachments/assets/92115ea5-331c-4f7e-988e-c6751bd719c0" />
+<img width="150" height="20" alt="tumblr_a75f53902d219419efda67847e140fd6_a976644e_250" src="https://github.com/user-attachments/assets/30c335fd-4ee0-4674-a5d9-02c1d1c6d651" />
+<img width="150" height="20" alt="tumblr_64a380856d647929e4e6f63ced92cdbb_cb873392_250" src="https://github.com/user-attachments/assets/1a7c5d07-79db-4c1a-9628-510cbd7ad542" />
+<img width="150" height="20" alt="tumblr_c7aa9128454204592039d79bf7461433_163a48d1_250" src="https://github.com/user-attachments/assets/2880983f-945c-48ca-a687-e0bd013ab8e3" />
+<img width="150" height="20" alt="tumblr_1eab3fed8aa94b008cef6d6736c907a7_ccc21cec_250" src="https://github.com/user-attachments/assets/4bc70ef4-0adb-4be0-a55a-3dbc43ba1703" />
+<img width="150" height="20" alt="tumblr_644d5651e12b2e2821228c0377e2bf89_4e3147ee_250" src="https://github.com/user-attachments/assets/14ca66c3-08e1-4505-90e3-77cfa7a8469a" />
+<img width="150" height="20" alt="tumblr_cd07abf147074d64e5e989cad3054eba_7e78b73d_250" src="https://github.com/user-attachments/assets/a3d00021-2235-40ac-b338-9b7739dabdf0" />
+<img width="150" height="20" alt="tumblr_12c3d7c2ba65136293b20ead8414d263_baf0604a_250" src="https://github.com/user-attachments/assets/99cd6907-a46f-43e3-8f60-cc731b31a5d9" />
