@@ -41,3 +41,20 @@
  〜⁠(╥﹏╥)⁠〜
 
 <ins>art in banner by : [@lochratgagruk](https://www.tumblr.com/lochratgagruk?source=share) on tumblr</ins>
+
+
+
+<img width="98" height="56" alt="tumblr_bb7993c1963c0c7faed5426aa750818e_7028c6d9_250" src="https://github.com/user-attachments/assets/8df5fcca-7b66-4803-949a-96a20456b98f" />
+
+<img width="98" height="56" alt="tumblr_c040e09bd8e16b5741923c0abfac0b50_97d52e6b_100" src="https://github.com/user-attachments/assets/2bc13402-bda8-41fb-bd06-146025e903f4" />
+
+<img width="98" height="56" alt="tumblr_433a1027f528bb23c2d284971c8e10cc_58e7cabe_250" src="https://github.com/user-attachments/assets/f3b2f41b-5381-41a8-8e2e-bf2fb900da63" />
+<img width="98" height="56" alt="tumblr_49fb36dc1a01c0d3687b14b0950a5032_6748667b_250" src="https://github.com/user-attachments/assets/66d40082-9840-41b7-a0a4-2accac743a0c" />
+<img width="98" height="56" alt="tumblr_bc7c1c4ffd42c96c7e70b9282a8dfd7a_c7ee36fe_100" src="https://github.com/user-attachments/assets/3354d413-1fe0-4c68-82f0-80fc7627ea27" />
+<img width="98" height="56" alt="tumblr_71651bb55f054319ab11fc4f46d72927_821ddeaf_100" src="https://github.com/user-attachments/assets/73baa24a-a2b1-4793-9822-e24696a2f3da" />
+<img width="98" height="56" alt="tumblr_5eeefea8ebe47e21f73fbf0a97bdafe5_a3522582_100" src="https://github.com/user-attachments/assets/0b5befae-768e-406c-8b02-504d6fb67c72" />
+<img width="98" height="56" alt="tumblr_982a0f6c2b1868413687fac390617359_6fb008b3_100" src="https://github.com/user-attachments/assets/313cd49e-e67f-498f-a95e-f148a35f5d46" />
+
+<img width="98" height="56" alt="tumblr_2f472e64bb1b3ae98c36daecc7ecf9da_07f18460_100" src="https://github.com/user-attachments/assets/3bcd3c81-dbf3-4e91-a774-c47ad18c2783" />
+
+
