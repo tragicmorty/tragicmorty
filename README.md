@@ -95,4 +95,4 @@
 <img width="150" height="20" alt="blinkiesCafe-N3" src="https://github.com/user-attachments/assets/6877a0f4-325c-4565-8000-330b5d0861f7" />
 <img width="150" height="20" alt="0141-digigender" src="https://github.com/user-attachments/assets/c9591557-22b9-4ee9-930e-84cbacbdb93c" />
 <img width="150" height="20" alt="tumblr_0db0632ed96691b0b9bcc81548690830_6908d392_250" src="https://github.com/user-attachments/assets/f5621a3a-e8e7-4c62-b75a-d533fb8b65bb" />
-<img width="300" height="40" alt="0269-sickashell" src="https://github.com/user-attachments/assets/3b6194ed-d616-412a-a26f-34aec97a0788" />
+<img width="150" height="20" alt="0269-sickashell" src="https://github.com/user-attachments/assets/3b6194ed-d616-412a-a26f-34aec97a0788" />
