@@ -1,4 +1,6 @@
 <img width="1200" height="882" alt="tumblr_8e7bdfc42b73677a4443a01524dd1ad3_aaf01cb3_400" src="https://github.com/user-attachments/assets/abe0bb03-bb36-4dcc-8cee-2c7bd23ac9c6" />
+<img width="250" height="33" alt="tumblr_a165581a45b6209b119dbcd296f7c2ce_1d7a8ab7_250" src="https://github.com/user-attachments/assets/9f95c63b-f8cd-44ba-8894-9e13b37d11b1" />
+
 ✦ <sub>SIGN MY ATA & DECO MY TREE/nf !!</sub>
 
 # ‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿
@@ -56,6 +58,7 @@
 
 
 <img width="150" height="20" alt="tumblr_f58245b621142b25b7dbd5af92def9e2_bf77a879_250" src="https://github.com/user-attachments/assets/11781f9b-bec1-4d45-b23a-16d197b96cbf" />
+<img width="150" height="20" alt="tumblr_17101d156e5ea365a7332ce5a359ae65_5b758fba_400" src="https://github.com/user-attachments/assets/968dddfb-873d-4e3b-8f08-7415b62912a1" />
 <img width="150" height="20" alt="tumblr_2bfa38ca4e83a2b44862ce43d3e7ddd0_7484a3b0_250" src="https://github.com/user-attachments/assets/8bafc1c8-f4f7-4cf7-94b0-9f800538bc74" />
 <img width="150" height="20" alt="tumblr_2052b14ddd3766bc2bc4562216905386_0ce46b1a_250" src="https://github.com/user-attachments/assets/95388d94-1ca9-4a74-8365-de70c53b8d27" />
 <img width="150" height="20" alt="tumblr_efb2d545ed7adfb54d893dcf03e83450_2c5c825b_250" src="https://github.com/user-attachments/assets/37e9711f-dd36-4363-9e8c-58723eaa76f6" />
@@ -96,3 +99,12 @@
 <img width="150" height="20" alt="0141-digigender" src="https://github.com/user-attachments/assets/c9591557-22b9-4ee9-930e-84cbacbdb93c" />
 <img width="150" height="20" alt="tumblr_0db0632ed96691b0b9bcc81548690830_6908d392_250" src="https://github.com/user-attachments/assets/f5621a3a-e8e7-4c62-b75a-d533fb8b65bb" />
 <img width="150" height="20" alt="0269-sickashell" src="https://github.com/user-attachments/assets/3b6194ed-d616-412a-a26f-34aec97a0788" />
+<img width="150" height="20" alt="tumblr_80ce398a32c581a7d1e9c5cde269f35d_a4ac0e44_250" src="https://github.com/user-attachments/assets/b646e695-12a1-46e6-8b46-2a8e215b29be" />
+<img width="150" height="20" alt="tumblr_71c3c143693ac60bfc1d0636df1f8cb9_78eedc0f_400" src="https://github.com/user-attachments/assets/1c5f27b2-3739-4d1c-b2f2-e26147183a94" />
+<img width="150" height="20" alt="tumblr_138496d8b6d6247a32a1db212a923125_46f5e383_250" src="https://github.com/user-attachments/assets/16bae240-9582-42fb-80d1-7847790e61f9" />
+<img width="150" height="20" alt="tumblr_f7e3c692013809c0f2c92d58b5d5b78c_adcffed6_400" src="https://github.com/user-attachments/assets/0949e19c-92ee-49dd-a8ec-a8b76b2a4b29" />
+<img width="150" height="20" alt="tumblr_f90e33bfacf2d17af9fb007be00f1866_ce9c14da_400" src="https://github.com/user-attachments/assets/0c409d4a-0811-4eeb-8ecb-49c92423346c" />
+<img width="150" height="20" alt="tumblr_126e8f59fca33107237c25e75a779477_5b9e99bc_250" src="https://github.com/user-attachments/assets/70171717-06c7-4de9-ae06-f714dc0f5e81" />
+<img width="150" height="20" alt="tumblr_4df1c408f3f2f304bd1f53d255112923_843237e6_250" src="https://github.com/user-attachments/assets/54841426-1cef-47d7-ae58-b738936663a4" />
+<img width="150" height="20" alt="tumblr_e6ece6c0a81d9a04f32f2f8f92de4b13_aff3b07f_250" src="https://github.com/user-attachments/assets/7a2a79de-b947-43f2-a560-0ed1b190da65" />
+<img width="150" height="20" alt="tumblr_ccf4683f6dce7b23d5604251a0af5aae_bdb9ce77_250" src="https://github.com/user-attachments/assets/2728aff6-e16c-47b8-bd22-acc5ca65cd0f" />
