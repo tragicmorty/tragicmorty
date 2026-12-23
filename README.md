@@ -27,7 +27,7 @@
 
   **˚.  INTERACT IF :**  You ship Rickorty ( PLEASE !! I REALLY NEED FRIENDS WHO LIKE IT ) , You like RnM, Or you just want some friends !! There's no need to fit this criteria to be my friend . Anyone is welcome with me as long as they're not in my DNIs !!
 
-  **˚.  DO NOT INTERACT IF :** You are an anti. For your own good. ; If you are Transphobic , Racist , Ableist , Sexist, Homophobic , a Pred , a Nazi/Fascist of any kind, Antifictionkin, Antiyume, Antifurry , Anti-xenoprns or MAGA , fuck off . DO NOT try to befriend me if under the age of 12 . If you are a Harmful Radqueer (supporting TransIDs, Paraphilias etc. ) i dont think i'll be very comfortable with you , though it's not a DNI , but i dont condone anything that hurts others . If you're not harmful then it's ok to interact !! Just know that i'm not very familiar with this stuff ok . . . Thin Ice if religious !! I'm Antitheist. I will respect you as a person , of course .
+  **˚.  DO NOT INTERACT IF :** You are an anti. For your own good. ; If you are Transphobic , Racist , Ableist , Sexist, Homophobic , a Pred , a Nazi/Fascist of any kind, Antifictionkin, Antiyume, Antifurry , Anti-xenoprns or MAGA , fuck off . DO NOT try to befriend me if under the age of 12 . If you are a Harmful Radqueer (supporting harmful TransIDs, hamrful Paraphilias etc. ) i dont think i'll be very comfortable with you , though it's not a DNI , but i dont condone anything that hurts others . If you're not harmful then it's ok to interact !! Just know that i'm not very familiar with this stuff ok . . . Thin Ice if religious !! I'm Antitheist. I will respect you as a person , of course .
 
  ## ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀──────── ꒰ PTOWN BOUNDARIES ꒱ ────────
 
@@ -52,9 +52,18 @@
 <img width="98" height="56" alt="tumblr_49fb36dc1a01c0d3687b14b0950a5032_6748667b_250" src="https://github.com/user-attachments/assets/66d40082-9840-41b7-a0a4-2accac743a0c" />
 <img width="98" height="56" alt="tumblr_bc7c1c4ffd42c96c7e70b9282a8dfd7a_c7ee36fe_100" src="https://github.com/user-attachments/assets/3354d413-1fe0-4c68-82f0-80fc7627ea27" />
 <img width="98" height="56" alt="tumblr_71651bb55f054319ab11fc4f46d72927_821ddeaf_100" src="https://github.com/user-attachments/assets/73baa24a-a2b1-4793-9822-e24696a2f3da" />
-<img width="98" height="56" alt="tumblr_5eeefea8ebe47e21f73fbf0a97bdafe5_a3522582_100" src="https://github.com/user-attachments/assets/0b5befae-768e-406c-8b02-504d6fb67c72" />
-<img width="98" height="56" alt="tumblr_982a0f6c2b1868413687fac390617359_6fb008b3_100" src="https://github.com/user-attachments/assets/313cd49e-e67f-498f-a95e-f148a35f5d46" />
-
+<img width="98" height="56" alt="tumblr_5eeefea8ebe47e21f73fbf0a97bdafe5_a3522582_100" src="https://github.com/user-attachments/assets/0b5befae-768e-406c-8b02-504d6fb67c72" / >
 <img width="98" height="56" alt="tumblr_2f472e64bb1b3ae98c36daecc7ecf9da_07f18460_100" src="https://github.com/user-attachments/assets/3bcd3c81-dbf3-4e91-a774-c47ad18c2783" />
 
 
+
+<img width="150" height="20" alt="tumblr_2bfa38ca4e83a2b44862ce43d3e7ddd0_7484a3b0_250" src="https://github.com/user-attachments/assets/8bafc1c8-f4f7-4cf7-94b0-9f800538bc74" />
+<img width="150" height="20" alt="tumblr_2052b14ddd3766bc2bc4562216905386_0ce46b1a_250" src="https://github.com/user-attachments/assets/95388d94-1ca9-4a74-8365-de70c53b8d27" />
+<img width="150" height="20" alt="tumblr_efb2d545ed7adfb54d893dcf03e83450_2c5c825b_250" src="https://github.com/user-attachments/assets/37e9711f-dd36-4363-9e8c-58723eaa76f6" />
+<img width="150" height="20" alt="tumblr_52fc3aeacaf3ec6574b5c1f57a81a75d_618312aa_250" src="https://github.com/user-attachments/assets/becd158a-8b08-46ce-8c17-3350b008718a" />
+<img width="150" height="20" alt="tumblr_2e465a4c83b12ced348675fca1955304_74293e5e_250" src="https://github.com/user-attachments/assets/68e92e90-fe1d-4bd6-808a-5ee81253b1fb" />
+<img width="150" height="20" alt="tumblr_ea7b17029c39674491b18f72cbc586c5_0e55275c_250" src="https://github.com/user-attachments/assets/4513748d-dbfa-492b-ad9d-a53fe2c0e699" />
+<img width="150" height="20" alt="tumblr_e272ad39a313f248b82866fad20763e6_5f8484d8_250" src="https://github.com/user-attachments/assets/31dbbd73-c586-4333-8087-f8742b675b06" />
+<img width="150" height="20" alt="tumblr_97fd44bee1d73d013086a7b2b1e67a4c_796f8e99_250" src="https://github.com/user-attachments/assets/a82b6b51-b7a8-4f36-b559-0a7ddb690bd4" />
+<img width="150" height="20" alt="tumblr_af54ef268f1c45cc1bfa215cc36075cb_8e2f8a3e_250" src="https://github.com/user-attachments/assets/0b78fb95-8d41-4977-8e84-fe7842af8aa9" />
+<img width="150" height="20" alt="tumblr_ed5ca525b73e7b3a77a24b5ab70b31d9_dadcb62b_400" src="https://github.com/user-attachments/assets/37ef9d4f-0e42-4b1e-886a-8e4bee67ee05" />
